@@ -1,0 +1,5 @@
+a = int(input("Enter a: "))
+b = int(input("Enter b: "))
+c = int(input("Enter c: "))
+#a,b,c = int(input("a: "),input("b: "),input("c: "))
+print("product:",a*b*c)
